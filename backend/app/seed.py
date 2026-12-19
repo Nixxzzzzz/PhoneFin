@@ -39,6 +39,7 @@ def seed_database(db: Session) -> None:
         address="100 Feet Road, Indiranagar, Bengaluru",
     )
     db.add_all([shop_a, shop_b])
+    db.flush()
 
     # 2. Users across all SRS roles
     users = [
@@ -84,6 +85,7 @@ def seed_database(db: Session) -> None:
         ),
     ]
     db.add_all(users)
+    db.flush()
 
     # 3. Supported Device Matrix (FR-017)
     supported_models = [
@@ -168,6 +170,7 @@ def seed_database(db: Session) -> None:
         address="12 Indiranagar, Bengaluru",
     )
     db.add_all([cust_a, cust_b])
+    db.flush()
 
     dev_a = Device(
         id="DEV-1001",
@@ -183,6 +186,7 @@ def seed_database(db: Session) -> None:
         restriction_state="Active",
     )
     db.add(dev_a)
+    db.flush()
 
     calc = calculate_emi_plan(
         sale_price=38999,
@@ -212,6 +216,7 @@ def seed_database(db: Session) -> None:
         status="Draft",
     )
     db.add(emi_a)
+    db.flush()
 
     for row in calc.schedule:
         db.add(
