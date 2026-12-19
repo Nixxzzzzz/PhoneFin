@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneFin EMI &amp; DPC</string>
+    <string name="dpc_label">PhoneFin Device Policy Controller</string>
+    <string name="dpc_description">Manages financed smartphone EMI compliance, notices, and essential service protection.</string>
+</resources>

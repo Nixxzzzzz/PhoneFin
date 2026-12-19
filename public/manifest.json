@@ -1,0 +1,15 @@
+{
+  "short_name": "PhoneFin",
+  "name": "PhoneFin – Smart Device & EMI App",
+  "start_url": "/customer",
+  "display": "standalone",
+  "theme_color": "#1e3a8a",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
